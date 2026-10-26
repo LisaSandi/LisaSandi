@@ -46,6 +46,8 @@
 [youtube]: https://www.youtube.com/@lisakhanyasandi-ew1qr
 [instagram]: https://www.instagram.com/anayo_sandi/
 [linkedin]:www.linkedin.com/in/lisakhanya-sandi-293801366
+[Portfolio website]:[linkedin]:www.linkedin.com/in/lisakhanya-sandi-293801366
+
 
 <!--
 **joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
